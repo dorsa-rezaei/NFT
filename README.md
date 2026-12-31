@@ -13,6 +13,8 @@ A right-to-left landing page for a Persian NFT marketplace, built with HTML, CSS
 
 ## Built with
 
+I wrote the page in VS Code with:
+
 - HTML5
 - Bootstrap, right-to-left build
 - Custom CSS with two breakpoints, at 992 and 601 px
