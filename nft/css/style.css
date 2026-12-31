@@ -337,6 +337,9 @@ footer{
 .bg_07101D{
     background-color: var(--color_07101D);
 }
+.form_news_letters input{
+    direction: rtl;
+}
 .form_news_letters{
     width: 70%;
 }
