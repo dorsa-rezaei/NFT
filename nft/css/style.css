@@ -334,6 +334,9 @@ footer{
     background: radial-gradient(62.37% 62.37% at 50% 50%, rgba(8, 52, 164, 0.20) 21.7%, rgba(7, 15, 28, 0.00) 100%);
     -webkit-filter: blur(50px);
 }
+.bg_07101D{
+    background-color: var(--color_07101D);
+}
 .form_news_letters{
     width: 70%;
 }
