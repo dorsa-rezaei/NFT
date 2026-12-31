@@ -2,6 +2,8 @@
 
 A right-to-left landing page for a Persian NFT marketplace, built with HTML, CSS and Bootstrap.
 
+[View the live page](https://dorsa-rezaei.github.io/NFT/nft/)
+
 ## What is on the page
 
 - Header with navigation, sign-in and basket
